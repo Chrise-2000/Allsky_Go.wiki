@@ -24,7 +24,7 @@
 
 ---
 
-### 🧱 Non-Printed Components
+### 🧱 Other Components
 
 - [JMX 3.5-Inch Dome](https://www.amazon.com/s?k=JMX+3.5+inch+dome) – Amazon
 - [USB-C to USB-C Passthrough](https://www.amazon.com/s?k=usb-c+passthrough+panel+mount) – Amazon
